@@ -30,7 +30,6 @@ Son productos comerciales: el código es privado. Puedes conocerlos en sus sitio
 | **[modoQRiño](https://modoqrino.shop)** | Regalos digitales que se abren con un código QR, con cartas escritas con IA. |
 | **CorreoGo** | Creador de correos HTML con diseños tipo banner para comerciantes y emprendedores. |
 | **Agenda IA** | Agenda de citas con agentes de IA para salones de belleza. |
-| **[Socios Digitales](https://sociosdigitales.com)** | App web para negocios hecha en React + PHP. |
 | **[Perfilómetro](https://perfilometro.click)** | App web en Node.js. |
 
 ## 🛠️ Con qué trabajo
